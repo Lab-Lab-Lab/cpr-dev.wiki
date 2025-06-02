@@ -94,7 +94,8 @@
           - `DATABASE_URL=postgres://user:pass@localhost/teleband`
           - where `user` and `pass` are the username and password you have been using thus far.
 
-1. Fetch the `accompaniments` and `sample_audio` folders from a teammate
+1. Fetch the `accompaniments` and `sample_audio` folders from this [Backend-Media](https://github.com/Lab-Lab-Lab/MCPR-Backend-Media)
+   - Copy this repo to a different place (don't want to copy a repo into a repo, Repoception)
    - Create a new folder within the `teleband` folder in your backend clone called `media`
    - paste the two folders in there
      - **Ensure that the newly created folders are "greyed out" in the VSCode file explorer side pane**  
