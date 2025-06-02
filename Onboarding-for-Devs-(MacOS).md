@@ -54,6 +54,7 @@
 1. Fork *both* project repositories:
    1. [Backend](https://github.com/Lab-Lab-Lab/CPR-Music-Backend)
    2. [Frontend](https://github.com/Lab-Lab-Lab/CPR-Music)
+     - When you do this, it will give you the option to make a name. Make sure to include your first and last name to make it easier to find 
 
 1. Clone your forks (not the upstream, i.e., **not** the Lab Lab Lab repos)
    1. You can find the appropriate URL by clicking on the green 'Code' button at the top right of your Github screen. Ensure that the 'Local' tab at the top is selected, and unless you have made github aware of any SSH keys, choose `HTTPS` and copy that link.
