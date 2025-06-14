@@ -140,6 +140,8 @@ you're probably like, *how the !@#$ is there more???*. Thankfully, as long as yo
 1. Set the correct version of node
    1. From your frontend clone's directory, run: `nvm use 22.3.0`
    2. **DON'T SKIP THIS:** check that it was successful by running `node --version`. Your output should be `v22.3.0`.
+      *If the expected version information is not displayed after running the command, open a new terminal session and try again. If the issue 
+       persists, restart your computer and reattempt the command.
 2. run `npm i`
    - this is an alias for `npm install`, which installs all dependencies & dependencies of dependencies & dependencies of dependencies of dependencies (you get the point) for MusicCPR listed in package.json
    - it can take a minute so don't panic if it seems like it's hung
@@ -147,7 +149,7 @@ you're probably like, *how the !@#$ is there more???*. Thankfully, as long as yo
    - throw caution to the wind and even ignore the anticipated single "high severity vulnerability"
 3. Launch it
    1. Make sure the backend is still running
-   2. Cross your fingers for hopefully the last time and run `npm run dev``
+   2. Cross your fingers for hopefully the last time and run `npm run dev`
    3. In your browser, navigate to http://localhost:3000/
    4. Try to login with one of the demo users provided to you
 
